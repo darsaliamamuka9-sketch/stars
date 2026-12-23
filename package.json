@@ -1,0 +1,8 @@
+{
+  "name": "stars",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node site/server.mjs", "moderate": "node site/moderate.mjs" },
+  "dependencies": { "@vercel/blob": "^3.0.1" }
+}

@@ -3,3 +3,5 @@ site/data/
 node_modules/
 __pycache__/
 .claude/settings.local.json
+.env*
+.vercel
