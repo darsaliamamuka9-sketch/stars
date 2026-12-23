@@ -1,0 +1,5 @@
+# მომხმარებლების ამბები და ფოტოები, დამტკიცებამდეც: არ უნდა აიტვირთოს
+site/data/
+node_modules/
+__pycache__/
+.claude/settings.local.json
